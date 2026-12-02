@@ -1,0 +1,18 @@
+# Personal vault data, notes, media, HTML outputs & local DB (never publish)
+raw/
+notes/
+transcripts/
+frames/
+html/
+data/
+inbox.txt
+.obsidian/
+
+# Secrets & Python caches
+.env
+*.key
+*.pem
+__pycache__/
+*.pyc
+*.db
+.DS_Store
