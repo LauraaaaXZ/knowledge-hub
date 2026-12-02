@@ -63,3 +63,9 @@ D:\Programs\Python\Python313\python.exe scripts\ingest.py --dry-run --url "https
 # 7. 【付费开关】仅当你明确授权调用 TikHub API 批量拉取 inbox.txt 抖音链接时
 D:\Programs\Python\Python313\python.exe scripts\ingest.py --inbox --use-tikhub
 ```
+
+---
+
+## Authorship, Open-Source Tools & Privacy Note
+- **Original Engine**: Designed and built as an independent personal knowledge workflow engine (developed with AI-assisted coding) using Python standard library modules alongside open-source local tools (`yt-dlp`, local Whisper).
+- **Privacy & Compliance**: Personal vault data (`raw/`, `notes/`, `transcripts/`, `data/`, `inbox.txt`) are excluded from this repository via `.gitignore`. Users are responsible for complying with applicable copyright rules and platform terms when archiving content locally.
